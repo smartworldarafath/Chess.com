@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://www.chess.com"><img src="https://img.shields.io/badge/Official_Platform-chess.com-81B64C?style=for-the-badge&logo=chess.com&logoColor=white" alt="Official Website" /></a>
+  <a href="https://smartworldarafath.github.io/Chess.com/"><img src="https://img.shields.io/badge/🎮_PLAY_LIVE_WEB_GAME-chess.com-81B64C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play Live Web Game" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-00C853?style=for-the-badge" alt="License" /></a>
   <img src="https://img.shields.io/badge/Engine-Stockfish_16_NNUE-795548?style=for-the-badge" alt="Engine" />
   <img src="https://img.shields.io/badge/App_Package-com.chess-0066FF?style=for-the-badge" alt="Package" />
@@ -18,6 +19,12 @@
 
 <p align="center">
   <em>Compete against players worldwide, challenge AI bots with distinct personalities, review your games with move-by-move accuracy ratings, and elevate your ELO.</em>
+</p>
+
+<p align="center">
+  <a href="https://smartworldarafath.github.io/Chess.com/">
+    <img src="https://img.shields.io/badge/▶️_LAUNCH_INSTANT_PLAY-Stockfish_16_AI_&_2_Player-81B64C?style=for-the-badge&logo=lichess&logoColor=white" alt="Launch Instant Play" height="40" />
+  </a>
 </p>
 
 ---
