@@ -32,7 +32,7 @@
 
 <p align="center">
   <a href="https://github.com/smartworldarafath/Chess.com/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Chess.com/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Chess.com/"><img src="https://hits.sh/github.com/smartworldarafath/Chess.com.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Chess.com/graphs/traffic"><img src="https://raw.githubusercontent.com/smartworldarafath/smartworldarafath/main/assets/visits/Chess.com.svg" alt="Total Visits" /></a>
   <a href="https://github.com/smartworldarafath/Chess.com/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Chess.com?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
 </p>
 
